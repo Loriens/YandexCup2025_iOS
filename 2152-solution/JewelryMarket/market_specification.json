@@ -1,0 +1,117 @@
+{
+  "id": 1,
+  "action_buttons": [
+    {
+      "system_icon": "share"
+    },
+    {
+      "system_icon": "heart"
+    },
+    {
+      "system_icon": "close"
+    }
+  ],
+  "title": {
+      "first_line": "Слеза Джинна",
+      "second_line": "5 карат"
+  },
+  "description": "Застывшая слеза джинна, поражённого красотой морских глубин",
+  "categories": ["Камни", "Драгоценности"],
+  "image_section": {
+      "image_resource_name": "blue",
+      "total_pages": 3,
+      "active_page": 0
+  },
+  "informer": {
+    "system_left_icon": "star.fill",
+    "text": "Вобрал в себя всю синеву вод Босфора в ясный день"
+  },
+  "item_options": {
+      "title": "Цвета",
+      "items": [
+          {
+            "title": "Синий",
+            "subtitle": "1000₺",
+            "is_selected": true
+          },
+          {
+            "title": "Красный",
+            "subtitle": "2000₺",
+            "is_selected": false
+          },
+          {
+            "title": "Зеленый",
+            "subtitle": "7000₺",
+            "is_selected": false
+          }
+      ]
+  },
+  "styles": {
+    "background_color": "#030303",
+    "action_buttons": {
+      "background_color": "#D9FF47",
+      "tint_color": "#21201F",
+      "icon_size": 22,
+      "spacing": 8
+    },
+    "image_section": {
+      "image_height": 385,
+      "background_color": "#030303",
+      "pagination": {
+        "active_dot_size": 8,
+        "inactive_dot_size": 6,
+        "dot_color": "#AAAAAA",
+        "inactive_opacity": 0.3,
+        "spacing": 6
+      }
+    },
+    "category_buttons": {
+      "font_size": 13,
+      "font_weight": "medium",
+      "background_color": "#D9FF47",
+      "tint_color": "#030303",
+      "corner_radius": 10,
+      "spacing": 4
+    },
+    "title": {
+      "first_line_font_size": 32,
+      "first_line_font_weight": "heavy",
+      "first_line_color": "#D9FF47",
+      "second_line_font_size": 32,
+      "second_line_font_weight": "heavy",
+      "second_line_color": "#FFFFFF"
+    },
+    "description": {
+      "font_size": 16,
+      "font_weight": "normal",
+      "text_color": "#FFFFFF"
+    },
+    "informer_section": {
+      "background_color": "#00D7D2",
+      "tint_color": "#21201F",
+      "font_size": 13,
+      "font_weight": "regular",
+      "corner_radius": 20
+    },
+    "item_options_section": {
+      "title_section": {
+        "background_color": "#151515",
+        "tint_color": "#D9FF47",
+        "font_size": 13,
+        "corner_radius": 6
+      },
+      "buttons": {
+        "title_font_size": 16,
+        "subtitle_font_size": 13,
+        "title_text_color": "#D9FF47",
+        "subtitle_text_color": "#FFFFFF",
+        "selected_border_color": "#D9FF47",
+        "unselected_border_color": "#D2D0CC",
+        "selected_border_width": 2,
+        "unselected_border_width": 1,
+        "corner_radius": 16,
+        "spacing": 8
+      }
+    }
+  }
+}
